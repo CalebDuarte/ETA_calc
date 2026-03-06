@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ETA Calculator</title>
+    <style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+        min-width: 100vw;
+        min-height: 100vh;
+        background-color: rgb(219, 219, 219);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    input{
+        width: 85%;
+        height: 35px;
+        margin-bottom: 20px;
+        margin-top: 20px;
+    }
+
+    .container{
+        border: 2px solid black;
+        width: 30vw;
+        height: 60vh;
+        text-align: center;
+        background-color: white;
+        border-radius: 10px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    h1{
+        margin-top: 35px;
+        margin-bottom: 20px;
+    }
+    button{
+        width: 85%;
+        height: 40px;
+    }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>ETA Calculator</h1>
+        <p>Enter distance (miles):</p>
+        <input type="number" id="travelDistance" placeholder="Example: 4">
+        <p>Enter Speed(mph):</p>
+        <input type="number" id="milesHour" placeholder="Example: 20">
+        <button onclick="calculateSpeed()">Calculate ETA</button>
+        <div id="result"></div>
+    </div>
+    
+
+<script src="app.js"></script>
+</body>
+</html>
